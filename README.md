@@ -1,8 +1,19 @@
-# React + Vite
+# All Quran Apps
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+There are three sister Quran Apps:
+- Quran App in Arabic with Urdu Translation
+- Quran App in Arabic Only
+- Quran App in Urdu Traslation Only
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Quran App in Arabic with Urdu Translation
+- Repo Link: https://github.com/RaoAkif/Quran
+- Live Link: https://quranpakinarabicurdu.netlify.app
+
+## Quran App in Arabic Only
+- Repo Link: https://github.com/RaoAkif/QuranArabic
+- Live Link: https://quranpakinarabic.netlify.app
+
+## Quran App in Urdu Traslation Only
+- Repo Link: https://github.com/RaoAkif/QuranPakInUrdu
+- Live Link: https://quranpakinurdu.netlify.app
